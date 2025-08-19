@@ -27,6 +27,13 @@ jobs:
       - name: Show Flutter version
         run: flutter --version
 
+      # >>> INI PENTING: generate folder android di project app
+      - name: Bootstrap Android project (if missing)
+        working-directory: mikbill_client_flutter
+        run: |
+          flutter create . --platforms=android
+          # aman: tidak menimpa lib/main.dart & pubspec.yaml yang sudah ada
+
       - name: Install dependencies
         working-directory: mikbill_client_flutter
         run: flutter pub get
