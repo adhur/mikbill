@@ -1,8 +1,8 @@
 
 name: mikbill_client
-description: MikBill client app (demo) for MikroTik billing
+description: MikBill client app (direct API demo)
 publish_to: "none"
-version: 0.1.0+1
+version: 0.2.0+3
 
 environment:
   sdk: ">=3.3.0 <4.0.0"
@@ -10,7 +10,6 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  webview_flutter: ^4.7.0
 
 dev_dependencies:
   flutter_test:
